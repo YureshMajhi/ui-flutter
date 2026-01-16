@@ -15,13 +15,15 @@ class MyApp extends StatelessWidget {
           backgroundColor: Colors.green,
           title: const Text('Flutter is Fun!'),
         ),
-        body: Row(
-          mainAxisAlignment: MainAxisAlignment.center,
-          crossAxisAlignment: CrossAxisAlignment.end,
-          children: const [
-            Expanded(flex: 1, child: Icon(Icons.backpack)),
-            Icon(Icons.leaderboard),
-            Icon(Icons.outbond_rounded),
+        body: Stack(
+          children: [
+            Container(color: Colors.red, width: 100, height: 100),
+            Icon(Icons.telegram),
+            Positioned(top: 45, left: 55, child: Icon(Icons.verified)),
+            Align(
+              alignment: Alignment.center,
+              child: Icon(Icons.verified_sharp),
+            ),
           ],
         ),
       ),
